@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Boxes</title>
+  <style>
+    .outer-box {
+      width: 400px;
+      height: 300px;
+      border: 2px solid #333;
+      border-radius: 16px;
+      margin: 40px auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: #fafafa;
+      position: relative;
+      overflow: visible;           
+      padding-top: 12px;          
+    }
+
+    .box-label {
+      font-size: 1.2rem;
+      font-weight: bold;
+      letter-spacing: 1px;
+      position: absolute;
+      top: 0;                       
+      left: 50%;
+      transform: translate(-50%, -50%); 
+      background: #fafafa;         
+      padding: 0 12px;
+      white-space: nowrap;
+    }
+
+    .circles-container {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      justify-content: center;
+      align-items: center;
+      height: 100%;
+    }
+
+    .circle-img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #888;
+      background: #fff;
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="outer-box">
+    <div class="box-label">Box 1</div>
+
+    <div class="circles-container">
+      <img
+        class="circle-img"
+        src="https://i.guim.co.uk/img/static/sys-images/Guardian/Pix/pictures/2008/03/03/hitler276.jpg?width=465&dpr=1&s=none&crop=none"
+        alt="Image 1"
+      />
+      <img
+        class="circle-img"
+        src="https://hips.hearstapps.com/hmg-prod/images/gettyimages-544266826.jpg"
+        alt="Image 2"
+      />
+      <img
+        class="circle-img"
+        src="https://cdn.britannica.com/40/184740-050-781F76B3/Maximilien-Robespierre.jpg"
+        alt="Image 3"
+      />
+    </div>
+  </div>
+</body>
+</html>
